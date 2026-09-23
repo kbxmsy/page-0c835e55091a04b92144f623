@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "29afccc4a9b87e16d6d24730",
+  "owner": "kbxmsy",
+  "repo": "page-0c835e55091a04b92144f623",
+  "title": "911Cloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "0c835e55091a04b92144f623",
+      "a": "911Cloud",
+      "b": "稳定全球clash加速器",
+      "entity": "911Cloud",
+      "brand": "911Cloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3d8347bc26e770e7f598259a599a18100c401e92b5925d1c67bede0b4fbe839f",
+      "content": {
+        "primary_entity": "911Cloud",
+        "keyword1": "911Cloud",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Windows、macOS、Android、iOS 与路由器上，按设备类型选择 Clash 客户端并导入订阅。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "挑一个合用的套餐，把 911Cloud 订阅配进常用客户端。",
+          "AI_CLOSING_TITLE": "开始配置 911Cloud",
+          "AI_DESCRIPTION": "，911Cloud 提供多档订阅方案，按设备数量与月流量选择即可。基础版适合手机与笔记本轻度使用，旗舰版加入 IPLC 专线并提升并发设备数，团队版面向多人协作与高带宽场景。订阅导入 Clash 等客户端后即可切换节点，按客户端文档完成配置。",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求与订阅周期三个角度挑套餐。",
+          "AI_FEATURES_TITLE": "怎么选 911Cloud 套餐",
+          "AI_FEATURE_TEXT_1": "手机加笔记本按 3 台设备选基础版，家庭多设备可直接看旗舰版的 5 台。",
+          "AI_FEATURE_TITLE_1": "按设备数量挑",
+          "AI_FEATURE_TEXT_2": "月用 100GB 以内选基础版，常看高清与玩游戏可考虑 300GB 旗舰版。",
+          "AI_FEATURE_TITLE_2": "按流量需求挑",
+          "AI_FEATURE_TEXT_3": "年付比月付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_3": "按订阅周期挑",
+          "AI_GUIDE_INTRO": "先确认设备与用量，再依客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步开始使用 911Cloud",
+          "AI_HERO_INTRO": "911Cloud 提供多档订阅套餐，覆盖个人设备到团队协作场景。按设备数量、月流量与订阅周期选择基础版、旗舰版或团队版，再在 Clash 等客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量挑 911Cloud 套餐",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，1000GB 支持 20 台",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数量与年付价格，选贴合使用场景的一档。",
+          "AI_PLANS_TITLE": "911Cloud 套餐对比",
+          "AI_STEP_TEXT_1": "按常用设备数量与每月流量，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TITLE_1": "选择订阅方案",
+          "AI_STEP_TEXT_2": "确认客户端系统与版本，查看订阅格式与设备数量上限是否匹配。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在 Clash 等客户端中依文档导入订阅链接，保存后切换节点使用。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "911Cloud 多档订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "911Cloud 三档套餐有什么区别？",
+          "AI_FAQ_ANSWER_1": "月流量分别为 100GB、300GB、1000GB；设备上限为 3 台、5 台、20 台；旗舰版与团队版提供更高带宽或专线节点。",
+          "AI_FAQ_QUESTION_2": "月付和年付怎么选？",
+          "AI_FAQ_ANSWER_2": "年付价格更低，如基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。先按月试用，确认稳定后再转年付。",
+          "AI_FAQ_QUESTION_3": "一个账号可以同时连几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版 3 台，旗舰版 5 台，团队版 20 台。超出后新设备可能无法同时连接，可升级套餐扩容。",
+          "AI_FAQ_QUESTION_4": "支持哪些客户端？",
+          "AI_FAQ_ANSWER_4": "按设备系统选择对应客户端，再按客户端文档导入订阅。具体兼容情况以所用客户端说明为准。",
+          "AI_FAQ_QUESTION_5": "流量用超了怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽可升级至更高档套餐，或等到下个计费周期重置。团队版 1000GB 适合高用量场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1goy3e9ihya.com",
+    "host": "xn--yfrw1goy3e9ihya.com"
+  },
+  "file_hashes": {
+    "index.html": "d96669e4a31b30ff78d011a678b1d4278eb16cbd18fecdf307e67ddb55042ea8",
+    "sitemap.xml": "cbb100b3c5b35703851d322f9ff2185e374776432dde162723d08a69d058c4fa",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "64e98ae044d8de161bc61e557048ecfb29d9cda70bf9e20779ca416e47202e48",
+    "robots.txt": "529419570c8a1cb28c6b3cb1d2a8000d62578d8e265168d58dbd06499be0d5ba",
+    "ed951fef91185d0367dd2d77fd23b1f2.txt": "3633248be97f25b2e156aea5280f217496423e76cdc658010df8891fb7a85792"
+  },
+  "revision": "f2cdf52c89857b04f98aa927f30f18d029f8d3a1dc81507700f59fc06fa23ccf"
+}
